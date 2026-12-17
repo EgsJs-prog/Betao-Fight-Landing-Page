@@ -255,8 +255,8 @@ export const TRAINING_VIDEO_SECTION = {
   description:
     "Mais do que treinar, é fazer parte de uma equipe. Conheça um pouco da nossa rotina e veja de perto a energia dos treinos no Betão Fight.",
   cta: "Conheça nossos planos →",
-  videoSrc: "/treino-rotina.mp4",
-  posterSrc: "/treino-rotina-poster.jpg",
+  videoSrc: "/betao-treinos-2026.mp4",
+  posterSrc: "/capa-betao-treinos.jpg",
   videoAriaLabel: "Vídeo da rotina de treinos no Betão Fight Club",
 } as const;
 
